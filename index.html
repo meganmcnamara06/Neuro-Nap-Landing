@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroNap</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #505153;
+  color: white;
+  overflow-x: hidden;
+}
+
+
+.bg-glow {
+  position: fixed;
+  width: 1000px;
+  height: 1000px;
+  background: radial-gradient(circle, rgba(255,100,0,0.25), transparent 60%);
+  top: -300px;
+  left: 50%;
+  transform: translateX(-50%);
+  filter: blur(120px);
+  z-index: -1;
+}
+
+
+.navbar {
+  padding: 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+
+.hero {
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #fb923c, #3b82f6, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 20px auto;
+  opacity: 0.8;
+  font-size: 1.2rem;
+}
+
+.hero img {
+  max-width: 450px;
+  margin-top: 50px;
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 20px 50px rgba(255,100,0,0.4));
+}
+
+.btn-main {
+  background: linear-gradient(135deg, #fb923c, #ef4444);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 0 25px rgba(255,100,0,0.5);
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 50px rgba(255,100,0,0.8);
+}
+
+
+.section {
+  padding: 100px 20px;
+}
+
+
+.feature-card {
+  background: rgba(15,23,42,0.6);
+  border-radius: 25px;
+  padding: 40px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: 0.4s;
+}
+
+.feature-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 30px 80px rgba(255,100,0,0.25);
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+
+.split {
+  background: linear-gradient(135deg, rgba(255,100,0,0.1), rgba(59,130,246,0.1));
+  border-radius: 30px;
+  padding: 60px;
+}
+
+
+.cta {
+  text-align: center;
+}
+
+.cta-box {
+  background: rgba(15,23,42,0.8);
+  border-radius: 30px;
+  padding: 60px;
+  border: 1px solid rgba(255,100,0,0.2);
+  box-shadow: 0 30px 80px rgba(255,100,0,0.2);
+}
+
+input {
+  border-radius: 50px !important;
+  padding: 15px;
+  background: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  color: white !important;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.6;
+}
+
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-25px); }
+  100% { transform: translateY(0px); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow"></div>
+
+
+<nav class="navbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <img src="images/Logo.png" class="logo">
+    <button class="btn-main">Join Waitlist</button>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <h1>
+    Sleep Smarter.<br>
+    <span class="gradient-text">Wake Up Powerful.</span>
+  </h1>
+  <p>NeuroNap is a next-gen sleep system using brain signals, heat, and smart tech to help you fall asleep instantly and recover faster.</p>
+  <button class="btn-main">Get Early Access</button>
+
+  <img src="images/Logo.png" alt="NeuroNap logo">
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <div class="icon">🧠</div>
+          <h5>Brain Sync</h5>
+          <p>EEG sensors guide your brain into deep sleep instantly.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <div class="icon">🔥</div>
+          <h5>Heat Relaxation</h5>
+          <p>Gentle warmth triggers faster sleep and relaxation.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <div class="icon">⚡</div>
+          <h5>Power Naps</h5>
+          <p>Feel fully recharged in minutes, not hours.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="row align-items-center split">
+      <div class="col-md-6">
+        <img src="images/headmask.jpg" class="img-fluid">
+      </div>
+      <div class="col-md-6">
+        <h2 class="gradient-text">Built for Students. Designed for Performance.</h2>
+        <p>Whether you're pulling all-nighters or struggling with insomnia, NeuroNap helps you recharge your brain and stay sharp when it matters most.</p>
+        <button class="btn-main">Join Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section cta">
+  <div class="container">
+    <div class="cta-box">
+      <h2 class="gradient-text">Join the NeuroNap Waitlist</h2>
+      <p class="mb-4">Be first to experience the future of sleep tech.</p>
+      <form class="row justify-content-center">
+        <div class="col-md-5">
+          <input type="email" class="form-control mb-3" placeholder="Enter your email">
+        </div>
+        <div>
+          <button class="btn-main">Join Waitlist</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 NeuroNap</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
